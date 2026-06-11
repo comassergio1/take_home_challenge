@@ -1,0 +1,49 @@
+# --- Python ---
+# Evita subir el entorno virtual (es lo más importante)
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# Evita archivos compilados de Python (basura que genera el sistema)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Herramientas de Desarrollo ---
+# Evita subir archivos de configuración de IDEs (Cursor, VS Code, PyCharm)
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# --- Dependencias y Lockfiles ---
+# (Opcional) Normalmente el uv.lock SI se sube a Git para que todos usen lo mismo.
+# Pero NO subas las librerías descargadas.
+
+# --- Variables de Entorno (¡SEGURIDAD CRÍTICA!) ---
+# Nunca, jamás, subas tus contraseñas o llaves API al repo
+.env
+.env.local
+.env.*
+secrets.py
+
+# --- Testing y Cobertura ---
+.pytest_cache/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# --- Sistema Operativo ---
+# Archivos basura de macOS y Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Docker ---
+# Si decides usar Docker más adelante
+.dockerignore
